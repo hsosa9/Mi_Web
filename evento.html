@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mi Web - Eventos</title>
+        <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    
+        <header>
+            
+     <h1><span>P</span><span>S</span><span>6</span><span> E</span><span>S</span><span> L</span>
+        o mejor</h1>
+          <nav>
+               <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="evento.html">Eventos</a></li>
+                    <li><a href="index.html#acerca-de">Acerca de</a></li>
+                    <li><a href="juegos.html">Juegos</a></li>
+               </ul>
+          </nav>
+        </header>
+
+        <section>
+                <h2>Registrate a Nuestro Proximo Evento</h2>
+                <P>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Odit facere accusantium deserunt possimus, porro, nihil 
+                error officia maiores reiciendis quam, deleniti non ipsum
+                sint impedit dolorum saepe numquam enim? Porro.
+                </P>
+
+                <form action="/index.html" method="post">
+                <fieldset>
+                        <label>Edad:
+                        <input type="number" name="edad" id="edad" min="18" max="99" required>
+                        </label>
+                        <legend>Registrate</legend>
+                        <label>Nombre:
+                        <input type="text" name="nombre" id="nombre" minlength="3"
+                        maxlength="20" required>
+                        </label>
+                        <label>Correo:
+                        <input type="email" name="correo" id="correo" required>
+                        </label>
+                </fieldset>
+
+                <fieldset>
+        <legend>Genero </legend>
+                <label>
+                Hombre
+                <input type="radio" name="genero" 
+                id="hombre" value="hombre" required>
+                </label>
+                <label>Mujer
+                        <input type="radio" name="genero" 
+                        id="mujer" value="mujer" required>
+                </label>
+
+                </fieldset>
+
+        <fieldset>
+                <legend>Eventos</legend>
+                <label for="envento">Seleccione el evento</label>
+                <select name="envento" id="envento">
+                <option value="conferencia_tec">Conferencia Tecnologica</option>
+                <option value="webinar_seo">Webinar sobre SEO</option>
+                <option value="taller_cloud">Taller sobre Cloud Computing</option>
+                </select>
+        </fieldset>
+
+        <fieldset>
+                <legend>Ciudades de eventos</legend>
+                <label for="ciudad">Ciudad:</label>
+                <input list="ciudades" id="ciudad" name="ciudad" required>
+                <datalist id="ciudades">
+                        <option value="Choluteca">
+                        <option value="Tegucigalpa">
+                        <option value="Danli">
+                        <option value="Ceiba">
+                        <option value="Ojojona">        
+
+                </datalist>
+        </fieldset>
+                 <button type="submit">Enviar</button>
+               <!-- <input type="submit" value="Enviar">-->
+                </form>
+
+        </section>
+
+        <section>
+                <h2>Mas informacion sobre los eventos</h2>
+                <details open>
+                <summary>Conferencia tecnología</summary>
+                <div>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                        Natus provident consectetur quos, dolores soluta perferendis? 
+                        Nostrum, architecto doloribus repudiandae esse, consectetur
+                         quisquam ipsa quaerat deleniti in suscipit minus adipisci ipsam!</p>   
+
+        <ul>
+                <li>Portatil</li>
+                <li>Sobremesa</li>
+                <li>PC</li>
+        </ul>
+                </div>     
+                </details>
+
+                <details>
+                        <summary>Webinar sobre SEO</summary>
+        <div>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum in velit 
+                reprehenderit neque possimus laboriosam aliquid libero perspiciatis 
+                ipsa tempora recusandae, reiciendis illo? Aliquam porro quod saepe a placeat dicta.</p>                        
+        <ul>
+                <li>Confiable</li>
+                <li>Durarero</li>
+                <li>Eficaz</li>
+        </ul>           
+        
+        </div>
+       
+                </details>
+
+                <details>
+                        <summary>Taller sobre Cloud Computing</summary>
+                                <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe similique 
+                pariatur cumque incidunt. Neque culpa id porro officia nostrum quisquam soluta,
+                ratione magnam magni, autem explicabo! Nemo corrupti repellat maiores?
+                </p>
+        <ul>
+                <li>Solidaridad</li>
+                <li>Solvencia</li>
+                <li>Economica</li>
+        </ul>
+                                </div>
+
+                </details>
+        </section>
+</body>
+</html>
